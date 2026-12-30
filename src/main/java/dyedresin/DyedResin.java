@@ -9,15 +9,14 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.ColorCollection;
-import net.minecraft.world.level.block.MultifaceBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
 import java.util.function.Function;
@@ -31,7 +30,7 @@ public final class DyedResin implements ModInitializer {
     /** A resin clump in each dye colour: placed on any side of a block like the vanilla one, dropped the same way. */
     public static final ColorCollection<Block> CLUMP_BLOCKS = ColorCollection.VALUES.map(DyedResin::clumpBlock);
     public static final ColorCollection<Item> CLUMPS = ColorCollection.zipMap(ColorCollection.VALUES, CLUMP_BLOCKS,
-            (colour, block) -> item(colour.getName() + "_resin_clump", props -> new BlockItem(block, props.useBlockDescriptionPrefix())));
+            (colour, block) -> item(colour.getName() + "_resin_clump", props -> new ResinClumpItem(block, props.useBlockDescriptionPrefix())));
 
     public static Identifier id(String path) {
         return Identifier.fromNamespaceAndPath(MOD_ID, path);
@@ -54,10 +53,10 @@ public final class DyedResin implements ModInitializer {
     /** The properties of vanilla's resin clump, with the dye's map colour. */
     private static Block clumpBlock(DyeColor colour) {
         Identifier id = id(colour.getName() + "_resin_clump");
-        return Registry.register(BuiltInRegistries.BLOCK, id, new MultifaceBlock(BlockBehaviour.Properties.of()
+        return Registry.register(BuiltInRegistries.BLOCK, id, new ResinClumpBlock(BlockBehaviour.Properties.of()
                 .setId(ResourceKey.create(Registries.BLOCK, id))
-                .mapColor(colour.getMapColor()).replaceable().noCollision().sound(SoundType.RESIN).ignitedByLava()
-                .pushReaction(PushReaction.POPPED)));
+                .mapColor(MapColor.DYE_TO_DEFAULT_COLOR.pick(colour)).replaceable().noCollision()
+                .sound(BlockSoundSets.RESIN).ignitedByLava().pushReaction(PushReaction.POPPED)));
     }
 
     private static Item item(String name, Function<Item.Properties, Item> factory) {

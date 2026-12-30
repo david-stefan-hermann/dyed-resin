@@ -33,7 +33,7 @@
   "dyedresin.book.clump.motto": "„Klebrig, glänzend und endlich blau.“",
   "dyedresin.book.clump.recipe": "Ein Klumpen und ein Farbstoff, egal wo im Feld.",
   "dyedresin.book.clump.recipe_eight": "Acht Klumpen um einen Farbstoff ergeben acht auf einmal.",
-  "dyedresin.book.clump.place": "Rechtsklick auf einen Block klebt den Klumpen an diese Seite. Weitere Klumpen kommen an die anderen Seiten derselben Stelle. Abgebaut lässt er jeden Klumpen fallen, der dort klebt.",
+  "dyedresin.book.clump.place": "Rechtsklick auf einen Block klebt den Klumpen an diese Seite. Weitere Klumpen kommen an die anderen Seiten derselben Stelle. Abgebaut lässt er jeden Klumpen fallen, der dort klebt. Ein Klumpen in einer anderen Farbe ersetzt die alten, und diese fallen herunter.",
   "dyedresin.book.clump.redye": "Ein gefärbter Klumpen nimmt jeden anderen Farbstoff an, du musst ihn vorher nicht auswaschen.",
   "dyedresin.book.clump.wash": "Lege einen gefärbten Klumpen allein ins Handwerksfeld: Du bekommst einen normalen Harzklumpen zurück. Der Farbstoff ist verbraucht.",
   "dyedresin.book.colours": "Farben",

@@ -109,6 +109,7 @@ def main():
     blocks = {'values': dyed}
     write(RES / 'data/minecraft/tags/block/replaceable.json', blocks)
     write(RES / 'data/minecraft/tags/block/combination_step_sound_blocks.json', blocks)
+    write(RES / 'data/minecraft/tags/block/washed_away_by_fluids.json', blocks)
     for language, entries in names.items():
         path = ASSETS / 'lang' / (language + '.json')
         lang = json.loads(path.read_text(encoding='utf-8'))

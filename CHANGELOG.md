@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+- **Replacing clumps**: a clump of another colour placed on a spot that is already taken makes the old clumps drop
+  instead of destroying them, plain clumps included.
+- Dyed clumps are in the block tag `washed_away_by_fluids`, like vanilla's clump.
+- Guide book: how replacing works. README: the armour trim material is the resin brick, not the clump.
+
 ## 0.1.1
 - **Guide book** from bcf-guide-book-lib 1.1.0: it is no longer handed out on joining (craft it from a book and a
   resin clump, or take it from the creative tab), and E closes it like Escape.

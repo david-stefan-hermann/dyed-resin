@@ -33,7 +33,7 @@
   "dyedresin.book.clump.motto": "\"Sticky, shiny, and finally blue.\"",
   "dyedresin.book.clump.recipe": "One clump and one dye, anywhere in the grid.",
   "dyedresin.book.clump.recipe_eight": "Eight clumps around a dye make eight at once.",
-  "dyedresin.book.clump.place": "Right-click a block to stick the clump to that side. More clumps go onto the other sides of the same spot. Breaking it drops every clump on it.",
+  "dyedresin.book.clump.place": "Right-click a block to stick the clump to that side. More clumps go onto the other sides of the same spot. Breaking it drops every clump on it. A clump of another colour takes the place of the old ones, which drop.",
   "dyedresin.book.clump.redye": "A dyed clump takes any other dye, so you can change its colour without washing it first.",
   "dyedresin.book.clump.wash": "Put a dyed clump into the grid on its own: you get a plain resin clump back. The dye is used up.",
   "dyedresin.book.colours": "Colours",
